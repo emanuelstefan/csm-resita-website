@@ -27,7 +27,7 @@
   [data-rise]:hover [data-riseline]{width:100%}
   [data-rise]:hover [data-arrow]{transform:translateX(5px)}
   [data-nav]:hover{color:#fff!important}
-  [data-nav]:hover [data-navline]{transform:scaleX(1)}
+  [data-nav]:hover [data-navline]{transform:scaleX(1)!important}
   [data-btn]:hover{transform:translateY(-2px)}
   [data-btnp]:hover{background:#fff;color:#0a0a0b;border-color:#fff}
   [data-btng]:hover{border-color:#fff;color:#fff}
@@ -35,6 +35,7 @@
   [data-arrowbtn]:hover{background:var(--red,#e10e1f);border-color:var(--red,#e10e1f);color:#fff}
   [data-social]:hover{background:var(--red,#e10e1f);border-color:var(--red,#e10e1f);color:#fff;transform:translateY(-3px)}
   [data-flink]:hover{color:#fff}
+  [data-navline]{height:3px!important;transition:transform .5s cubic-bezier(.65,0,.35,1)!important;bottom:-4px!important}
   @media(max-width:900px){
     [data-slide]{grid-template-columns:1fr!important;text-align:left}
     [data-slidemedia]{display:none!important}
@@ -116,7 +117,7 @@
           <span style="width:46px;height:2px;background:var(--red);display:block;"></span>
           <span style="font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:var(--red);font-size:15px;">1926 — 2026 · Centenar</span>
         </div>
-        <h1 data-hero-h1 style="font-family:'Anton',sans-serif;font-size:clamp(54px,7vw,104px);line-height:.92;margin:0;color:#fff;text-transform:uppercase;letter-spacing:-1px;">100 de ani de <span style="color:var(--red);">istorie</span>, pasiune și mândrie</h1>
+        <h1 data-hero-h1 style="font-family:'Anton',sans-serif;font-size:clamp(43px,5.6vw,83px);line-height:.92;margin:0;color:#fff;text-transform:uppercase;letter-spacing:-1px;">100 de ani de <span style="color:var(--red);">istorie</span>, pasiune și mândrie</h1>
         <p style="font-size:clamp(16px,1.4vw,20px);line-height:1.55;color:#b6b6ba;max-width:520px;margin:26px 0 36px;font-weight:300;">Un secol în roșu și negru, în inima Banatului Montan. „Milanul din Banat" scrie mai departe o poveste de neuitat.</p>
         <div style="display:flex;gap:16px;flex-wrap:wrap;">
           <a data-btn data-btnp href="#stiri" style="cursor:pointer;text-decoration:none;background:var(--red);color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:2px;text-transform:uppercase;font-size:15px;padding:15px 30px;border:1.5px solid var(--red);transition:all .3s;">Descoperă clubul</a>
@@ -132,7 +133,7 @@
           <span style="width:46px;height:2px;background:var(--red);display:block;"></span>
           <span style="font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:var(--red);font-size:15px;">Generații roș-negre</span>
         </div>
-        <h1 data-hero-h1 style="font-family:'Anton',sans-serif;font-size:clamp(54px,7vw,104px);line-height:.92;margin:0;color:#fff;text-transform:uppercase;letter-spacing:-1px;">Fotbal și pasiune, din <span style="color:var(--red);">tată în fiu</span></h1>
+        <h1 data-hero-h1 style="font-family:'Anton',sans-serif;font-size:clamp(43px,5.6vw,83px);line-height:.92;margin:0;color:#fff;text-transform:uppercase;letter-spacing:-1px;">Fotbal și pasiune, din <span style="color:var(--red);">tată în fiu</span></h1>
         <p style="font-size:clamp(16px,1.4vw,20px);line-height:1.55;color:#b6b6ba;max-width:520px;margin:26px 0 36px;font-weight:300;">La Reșița, dragostea pentru aceste culori se moștenește. De la bunici la nepoți, tribuna din Valea Domanului vibrează la fel.</p>
         <div style="display:flex;gap:16px;flex-wrap:wrap;">
           <a data-btn data-btnp href="#istoric" style="cursor:pointer;text-decoration:none;background:var(--red);color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:2px;text-transform:uppercase;font-size:15px;padding:15px 30px;border:1.5px solid var(--red);transition:all .3s;">Povestea noastră</a>
@@ -148,7 +149,7 @@
           <span style="width:46px;height:2px;background:var(--red);display:block;"></span>
           <span style="font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:var(--red);font-size:15px;">Sezon 2025 / 26</span>
         </div>
-        <h1 data-hero-h1 style="font-family:'Anton',sans-serif;font-size:clamp(54px,7vw,104px);line-height:.92;margin:0;color:#fff;text-transform:uppercase;letter-spacing:-1px;">Drumul nostru <span style="color:var(--red);">continuă</span></h1>
+        <h1 data-hero-h1 style="font-family:'Anton',sans-serif;font-size:clamp(43px,5.6vw,83px);line-height:.92;margin:0;color:#fff;text-transform:uppercase;letter-spacing:-1px;">Drumul nostru <span style="color:var(--red);">continuă</span></h1>
         <p style="font-size:clamp(16px,1.4vw,20px);line-height:1.55;color:#b6b6ba;max-width:520px;margin:26px 0 36px;font-weight:300;">Susține-ți echipa pe Stadionul Mircea Chivu, în Valea Domanului. Fiecare meci e o nouă pagină de istorie roș-negră.</p>
         <div style="display:flex;gap:16px;flex-wrap:wrap;">
           <a data-btn data-btnp href="#contact" style="cursor:pointer;text-decoration:none;background:var(--red);color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:2px;text-transform:uppercase;font-size:15px;padding:15px 30px;border:1.5px solid var(--red);transition:all .3s;">Program meciuri</a>
